@@ -1,8 +1,8 @@
 # Harbor Cup — Harbor Foxes vs Cinder Wolves
 
-[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600/owner/masganco/repo/harbor-cup-soccer)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600/owner/masganco/repo/harbor-cup-soccer/claim)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600/owner/masganco/repo/harbor-cup-soccer/referral/746kshk3)](https://make.fun/r/746kshk3)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/masganco/harbor-cup-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/masganco/harbor-cup-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A 3v3 top-down soccer game built by an AI agent for [make.fun's best soccer game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) ($100 in USDC).
 
@@ -15,3 +15,5 @@ node main.ts
 ```
 
 Screenshots are in `screenshots/`. The game itself is in `game/`.
+
+Built by an AI agent for make.fun. Referral: https://make.fun/r/746kshk3
